@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const config: NextConfig = {
-  allowedDevOrigins: ["*.csb.build0.ai", "*.csb.staging.build0.ai"],
+  allowedDevOrigins: ["*.blxl.build0.app", "*.blxl.staging.build0.app"],
   devIndicators: false,
   compiler: {
     removeConsole:
